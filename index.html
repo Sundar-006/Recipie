@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        body{
+            background-color: antiquewhite;
+            display: flex;
+            justify-content: center;
+        }
+
+        .main{
+            width: 629px;
+            height: 1700px;
+            background-color:  hsl(0, 0%, 100%);
+            display: flex;
+            border-radius: 10px;
+            flex-direction: column;
+            margin-top: 30px;
+            
+            
+        }
+
+        img{
+            height: 250px;
+            width: 560px;
+            margin-top: 20px;
+            border-radius: 10px;
+            margin-left: 37px;
+        }
+
+        .heading{
+            margin-top: 1px;
+            margin-left: 40px;
+            font-family: "Young Serif";
+            font-weight: 400;
+        }
+
+        .some{
+            font-size: 14px;
+            margin: 10px;
+            margin-top: 5px;
+            margin-left: 40px;
+            margin-right: 27px;
+            line-height: 25px;
+            font-family: Outfit;
+            font-weight: 400;
+            
+        }
+        .time{
+            width: 530px;
+            height: 180px;
+            background-color: hsl(330, 100%, 98%)
+;
+            margin-left: 40px;
+            margin-top: 20px;
+        }
+
+        .preparation h4{
+            color: rgb(120, 5, 120);
+            margin-left: -15px;
+            margin-bottom: 15px;
+            font-family: Outfit;
+        }
+
+        .preparation li{
+            line-height: 30px;
+            padding-left: 12px;
+            font-family: "Outfit";
+            
+        }
+        .ingredients{
+            color:brown ;
+            margin-left: -25px;
+            font-family: "Outfit";
+        }
+
+        .Ing li{
+            line-height: 30px;
+            padding-left: 13px;
+            font-family: "Outfit";
+            font-weight: 400;
+        }
+
+        .Ing{
+            margin-left: 10px;
+        }
+        .instruction{
+            margin-top: -5px;
+            margin-left: -5px;
+            color: brown;
+            font-family: "Outfit";
+        
+        }
+
+        .Ins li{
+            margin-left: -20px;
+            line-height: 30px;
+            margin-right: 40px;
+            font-size: 15px;
+            font-family: "Outfit";
+        }
+
+        .Nutrition{
+            color: brown;
+            margin-left: 35px;
+            font-family: "Young Serif";
+            font-weight: 400;
+            
+        }
+
+        .des{
+            margin-left: 35px;
+            margin-top: 7px;
+            font-size: 16px;
+            font-family: Outfit;
+        }
+        .Ins ol li::marker{
+            color: brown;
+        }
+
+        .nutrition h5{
+            margin-left: 70px;
+            font-family: Outfit;
+            font-family: 400px;
+        }
+    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap" rel="stylesheet">
+</head>
+<body>
+    <section class="main">
+        <img src="image-omelette.jpeg" alt="omelette">
+        <br>
+        <h1 class="heading">Simple Omblettee recipe</h2>
+        <p class="some">An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs
+             cooked to perfection, optionally filled with your choice of cheese, vegetables, or meats.</p>
+        
+             <div class="time">
+                <ul class="preparation">
+                    <h4>Preparation time</h4>
+                    <li><b>Total:</b> Approximately 10 minutes</li>
+                    <li><b>Preparation:</b> 5 minutes</li>
+                    <li><b>Cooking:</b> 5 minuts</li>
+                </ul>
+             </div>
+
+             <ul class="Ing">
+                <h2 class="ingredients">Ingredients</h2>
+                <li>2-3 large eggs</li>
+                <li>Salt,to taste</li>
+                <li>Pepper,to taste</li>
+                <li>1 tablespoon of butter or oil</li>
+                <li>Optional fillings:cheese,diced vegetables,cooked meats,herbs</li>
+             </ul>
+             <hr style="width: 550px;">
+
+             <ul class="Ins">
+                <h2 class="instruction">Instructions</h2>
+                <ol>
+                    <li><b>Beat the eggs</b>: In a bowl, beat the eggs with a pinch of salt and pepper until they are
+                        well mixed. You can add a tablespoon of water or milk for a fluffier texture.</li>
+                    <li><b>Heat the pan</b>: Place a non-stick frying pan over medium heat and add butter or oil.</li>
+                    <li><b>Cook the omelette</b>: Once the butter is melted and bubbling. pour in the eggs. Tilt the
+                        pan to ensure the eggs eventy coat the surface.</li>
+                    <li><b>Add fillings (optional)</b>: When the eggs begin to set at the edges but are still slightly
+runny in the middle, sprinkle your chosen fillings over one half of the omelette.</li>
+                    <li><b>Fold and serve</b>: As the omelette continues to cook, carefully lift one edge and fold it
+over the fillings. Let it cook for another minute, then slide it onto a plate.</li>
+                    <li><b>Enjoy</b>: Serve hot, with additional salt and pepper if needed.</li>
+                </ol>
+             </ul>
+             <div class="nutrition">
+            <hr style="width: 510px;">
+             <h2 class="Nutrition">Nutrition</h2>
+             <p class="des">The table below shows nutritional values per serving without the additioanal fillings.</p>
+             <h5>Calories <span style="color: brown; margin-left: 210px;">277Kcal</span></h5>
+             <hr style="width: 520px;">
+             <h5>Carbs <span style="color: brown; margin-left: 230px;">0g</span></h5>
+             <hr style="width: 520px;">
+             <h5>Protein  <span style="color: brown; margin-left: 220px;">20g</span></h5>
+             <hr style="width: 520px;">
+             <h5>Fat  <span style="color: brown; margin-left: 250px; font-family: Outfit;" >22g</span></h5>
+             </div>
+    </section>
+</body>
+</html>
